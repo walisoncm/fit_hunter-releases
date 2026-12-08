@@ -1,18 +1,18 @@
 # Fit Hunter Releases
 
-**Latest Version:** 1.5.2 (stable)
-**Date:** 2026-10-08
+**Latest Version:** 1.5.3 (stable)
+**Date:** 2026-12-08
 
-[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.2/fit_hunter_1.5.2.apk)
+[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.3/fit_hunter_1.5.3.apk)
 
 ## Release Notes
 
-# ✨ Fit Hunter v1.5.2 — Nutrition Card Fix
+# ✨ Fit Hunter v1.5.3 — System Photo Picker
 
 ## 🛠️ Improvements & Fixes
 
-- **Nutrition Card Always Visible**: The "Metabolic Fuel" card on the Status screen is now always shown. When no meals have been logged yet, it explains that meals recorded in apps connected to Health Connect will appear there.
-- **Fewer Health Permissions**: Fit Hunter no longer asks for permission to write nutrition data to Health Connect — it only reads the meals you log in other apps.
+- **System Photo Picker**: Choosing photos and videos to send in chats, or from the in-app camera, now opens Android's own photo picker. You pick exactly what to share, and Fit Hunter no longer asks for access to your whole photo and video library.
+- **Fewer Permissions**: The app no longer requests permission to read photos, videos and audio on the device.
 
 ---
 *This repository is automatically updated by CI/CD.*
