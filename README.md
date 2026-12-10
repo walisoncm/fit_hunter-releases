@@ -1,19 +1,25 @@
 # Fit Hunter Releases
 
-**Latest Version:** 1.5.4 (stable)
-**Date:** 2026-12-09
+**Latest Version:** 1.5.5 (stable)
+**Date:** 2026-12-10
 
-[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.4/fit_hunter_1.5.4.apk)
+[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.5/fit_hunter_1.5.5.apk)
 
 ## Release Notes
 
-# ✨ Fit Hunter v1.5.4 — More Accurate Camera Rep Counting
+# ✨ Fit Hunter v1.5.5 — Simpler Permissions and Camera Exercises in Your Language
+
+## 🔐 Simpler Permissions
+
+- **Guided Setup After Login**: The app no longer fires permission pop-ups on the login screen. After you sign in, one screen explains what each permission is for and asks for them one at a time, with an option to skip.
+- **Background Access in One Tap**: Background access to Health Connect, which keeps your stats and widget updated with the app closed, is now granted from a single system prompt. You no longer have to find Fit Hunter inside Health Connect's settings.
+- **Permissions in Settings**: A new Settings > Permissions screen shows what is granted and lets you allow anything you skipped.
+- **Fewer Requests**: Location is only asked when you start a GPS activity, and the health data prompt no longer lists data the app doesn't use.
 
 ## 🛠️ Improvements & Fixes
 
-- **Fast Reps Count**: The camera no longer misses a rep when the bottom position is only seen for an instant, which used to happen with quick push-ups, sit-ups and squats.
-- **No More Phantom Push-ups**: Bending your arms while sitting, or with your hips out of the frame, no longer counts as a push-up. A rep only counts when your body is visible and straight like a plank.
-- **Hidden Joints Are Ignored**: When a wrist, hip or ankle is hidden from the camera, the app no longer guesses its position. It asks you to adjust the framing instead of counting with a wrong angle.
+- **Camera Exercises in English**: The push-up, sit-up and squat camera screens — live guidance, the HUD, the guide and the quest complete summary — now follow the app language instead of always showing Portuguese.
+- **Clearer Camera Errors**: When the camera can't start, you see a short message asking you to try again instead of technical error text.
 
 ---
 *This repository is automatically updated by CI/CD.*
