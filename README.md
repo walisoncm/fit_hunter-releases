@@ -1,37 +1,47 @@
 # Fit Hunter Releases
 
-**Latest Version:** 1.5.6 (stable)
-**Date:** 2026-12-12
+**Latest Version:** 1.5.7 (stable)
+**Date:** 2026-12-13
 
-[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.6/fit_hunter_1.5.6.apk)
+[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.7/fit_hunter_1.5.7.apk)
 
 ## Release Notes
 
-# ✨ Fit Hunter v1.5.6 — Delete Your Account
+# ✨ Fit Hunter v1.5.7
 
-## 🛡️ Privacy
+## ⭐ Double XP
 
-- **Delete Your Account**: Delete account, at the end of Settings, permanently erases your profile, progress, synced health data, the messages and media you sent, your friends and your parties. Type the confirmation word to confirm. Parties you lead are handed over to the longest-standing member instead of disappearing for everyone. An active premium subscription must still be cancelled in Google Play or the App Store.
-
-## 🐛 Fixes
-
-- **Widget Follows Hunter Mode**: The home screen widget now shows the mission of your quest mode: push-ups, sit-ups, squats and distance in Hunter Mode, or steps, calories and distance in casual mode. Switching mode or logging reps updates it right away.
-- **Switching Accounts**: After signing in with another account, the app no longer shows the previous account's profile while loading, and no longer pops up a Google sign-in sheet when you did not sign in with Google.
-- **Sign in with Apple on Android**: Accounts created with Apple on an iPhone can now sign in on Android too, so moving to Android keeps your history.
-- **The System Asks Your Name**: Accounts created without a name (Sign in with Apple on Android) are asked for one during the Awakening, and "tap to continue" in System messages is easier to see.
-- **Name Changes**: Your hunter name can be changed once every 30 days, so nobody can pose as other hunters by renaming over and over. Edit Profile shows when you can change it again.
-- **Messages After Switching Accounts**: After deleting your account or signing in with another one, messages with your friends work right away, without restarting the app.
-- **Message From a Profile**: SEND MESSAGE on a profile opened from the ranking now opens the private chat.
-- **Create Party Menu**: With the keyboard open, the + button's menu now opens next to the button instead of floating away from it.
-- **Lost Chat Messages**: An old message that could no longer be opened could break the encrypted conversation with that friend, and every message they sent afterwards went missing. Conversations now keep working, and they recover on their own if the connection between the two phones is lost.
+- **Watch a Video, Double the XP**: After completing the daily mission or collecting a dungeon reward, you can choose to watch a short video and get the same XP again. It's optional — skip it and nothing changes.
+- **Ads on Browsing Screens**: The global ranking, exercise history and friends screens show a small banner at the bottom, and the System HUD shows one between its cards. Premium hunters see no ads.
+- **Daily Mission Screen Fixed**: Completing the daily mission and leveling up at the same time no longer leaves the level-up screen stuck over the app, and the "completed" text is now translated and fits on one line. The level-up screens are translated too, with each headline on a single line.
 
 ## 🍎 iPhone
 
-- **Sign in with Apple**: On iPhone you can now sign in with your Apple ID, next to Google. Google sign-in on iPhone was also fixed.
-- **Notifications on iPhone**: New messages from friends, parties and guilds now arrive as notifications on iPhone, also with the app closed. Tapping one opens the conversation.
-- **Message Text in Notifications**: On iPhone, chat notifications show the message itself, decrypted on your phone, even with the app closed.
-- **Unread Count on the Icon**: On iPhone, the app icon shows how many chat messages you have not read yet.
-- **Daily Quest Widget on iPhone**: The Daily Quest widget is now on iPhone too: add it to the home screen to follow your mission's progress, in casual or Hunter Mode.
+- **No White Flash on Launch**: Opening the app on iPhone no longer flashes a white screen before the dark interface.
+
+## 🏹 Hunter Mode
+
+- **Distance Counts Runs Only**: In Hunter Mode, the daily quest's distance now comes only from running workouts (outdoors or on a treadmill), recorded in the app or in Health Connect / Apple Health. Everyday steps no longer count toward it.
+
+## 🔤 Text Fixes
+
+- **Titles on One Line**: Bracketed titles such as the daily quest settings, hidden quest and penalty windows no longer break onto two lines, and long screen titles were shortened so they aren't cut off.
+- **Missing Translations**: The job change window, the onboarding buttons, the subscription price ("/mês") and the level in the global ranking now appear in Portuguese.
+- **Layout Fixes**: The Google account email in cloud backup stays on one line, and the guild list no longer overflows next to the request button.
+
+## 💬 Private Messages
+
+- **First Messages From a New Account**: A new account no longer sends encrypted messages before its security keys are on the server. Before, the other person could receive them very late or not at all; now the app publishes the keys first, tries again if that fails, and shows an error instead of sending a message nobody can read.
+- **Encryption Stays On After a Notification on iPhone**: A notification arriving while the app was in the background could stop the iPhone from receiving messages and reactions until the app was reopened.
+- **Reactions Arrive Right Away**: Reactions, edits and live locations in private chats now appear as soon as they're sent. Before, they only showed up after the other person reopened the app.
+
+## ⚔️ Daily Penalty
+
+- **Penalty After Midnight**: The daily penalty is now applied right after midnight (around 00:05) for the day that just ended, instead of at 23:55, so activity up to the end of the day counts.
+
+## 🔔 Notifications
+
+- **Penalty Alerts Shown Once**: The penalty warning and the "penalty reversed" notification no longer appear twice on Android.
 
 ---
 *This repository is automatically updated by CI/CD.*
