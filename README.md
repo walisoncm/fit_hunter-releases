@@ -1,20 +1,23 @@
 # Fit Hunter Releases
 
-**Latest Version:** 1.5.8 (stable)
+**Latest Version:** 1.5.9 (stable)
 **Date:** 2026-12-15
 
-[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.8/fit_hunter_1.5.8.apk)
+[⬇️ Download APK](https://github.com/walisoncm/fit_hunter-releases/releases/download/v1.5.9/fit_hunter_1.5.9.apk)
 
 ## Release Notes
 
-# ✨ Fit Hunter v1.5.8
+# ✨ Fit Hunter v1.5.9
 
-## 💬 Messages on More Than One Device
+## ⚔️ Party Missions
 
-- **One Device for Messages**: Private, guild and party messages are end-to-end encrypted and now arrive on one device per account. Signing in on a second phone or on the desktop no longer breaks messages on the first one.
-- **You Choose the Device**: The first time you sign in on another device, Fit Hunter asks whether to receive your messages there, explaining what changes. On the other devices, chats show where your messages are and a button to bring them over. The device you choose first receives the message history straight from the previous one (or, if it doesn't answer, from your latest backup), so nothing is lost in the switch.
-- **Switching Accounts on a Device**: When another account signs in on a phone or computer, the previous account's encryption keys and messages are cleared from it. Before, the new account reused them and its messages couldn't be read.
-- **Messages No Longer Get Lost After a Reset**: When a contact can't read one of your private messages, Fit Hunter sends it again on a fresh secure session, and a new conversation session no longer breaks when its messages arrive out of order.
+- **Missions Count From When They Are Set**: Party missions only count activity done after the mission is set, or after you joined the party. Steps taken earlier in the day no longer count toward it, for any member.
+- **Missions Have an End**: Portal missions last until the end of the day, like the daily quest. Custom missions end on the day chosen by whoever creates them, or have no time limit and run until the leader ends them. The mission card shows how much time is left.
+- **Ranking at the End**: When a mission ends, on time or ended by the leader, the party chat congratulates the top 3. Tap the message to see the full ranking.
+
+## 🐛 Fixes
+
+- **Live Party and Guild Messages**: Party and guild messages from other members show up as they arrive again, including right after you create a party, instead of only after reopening the app.
 
 ---
 *This repository is automatically updated by CI/CD.*
